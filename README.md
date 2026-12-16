@@ -1,4 +1,4 @@
-﻿# AtlasPlanner — 玩家藏身處與祭祀輿圖路線規劃（POE2Fixer 插件）
+# AtlasPlanner — 玩家藏身處與祭祀輿圖路線規劃（POE2Fixer 插件）
 
 把 Atlas2 的「玩家藏身處」與「祭祀輿圖路線」兩個子功能抽出來，做成
 POE2Fixer（`E:\poetools\fixer`）可用的原生插件。只包含這兩個功能，沒有
@@ -64,7 +64,7 @@ POE2Fixer 的「從 GitHub 新增」要求：
 本專案已按這個結構準備：
 
 - 儲存庫資料夾：`AtlasPlanner-fixer`
-- GitHub 儲存庫名稱建議：`AtlasPlanner`
+- GitHub 儲存庫名稱：**必須是 `AtlasPlanner`**（與 `Plugins/AtlasPlanner/AtlasPlanner.dll` 一致）
 - Release asset：`AtlasPlanner.zip`
 - zip 內部：`Plugins/AtlasPlanner/AtlasPlanner.dll`（另含 README）
 
