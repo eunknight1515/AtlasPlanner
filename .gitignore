@@ -1,0 +1,13 @@
+# Build outputs
+build/
+x64/
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.exe
+
+# Local test/plugin state
+test-*/
+config/
