@@ -1,13 +1,7 @@
 # AtlasPlanner — 玩家藏身處與祭祀輿圖路線規劃（POE2Fixer 插件）
 
-把 Atlas2 的「玩家藏身處」與「祭祀輿圖路線」兩個子功能抽出來，做成
-POE2Fixer（`E:\poetools\fixer`）可用的原生插件。只包含這兩個功能，沒有
-Atlas2 的地圖標籤、內容圖示、最短路徑、藏身處以外的地圖顯示或 VaalHub 資料。
+自用
 
-- 插件 ID / 資料夾：`AtlasPlanner`
-- 目前版本：`1.0.0`
-- 需要：POE2Fixer 366 或更新版本（SDK v6 / ImGui 1.93）
-- 預設 UI 語言：繁體中文（與遊戲客戶端用語一致）
 
 ## 功能
 
@@ -49,28 +43,7 @@ Atlas2 的地圖標籤、內容圖示、最短路徑、藏身處以外的地圖�
    `Plugins\` 下。
 2. 重啟 POE2Fixer。
 3. 在 Plugins 分頁啟用 **Atlas Planner**，開啟它的設定頁。
-4. 若同時安裝了 Foretold Rewards，請擇一使用，避免兩個祭祀規劃視窗重疊。
 
-本機已可直接放到：`E:\poetools\fixer\Plugins\AtlasPlanner\`。
-
-## 透過 GitHub 外掛管理器新增
-
-POE2Fixer 的「從 GitHub 新增」要求：
-
-- 貼上 GitHub 儲存庫網址；
-- 最新 Release 必須附帶 `<Repo>.zip`；
-- zip 內必須有 `Plugins/<Repo>/<Repo>.dll`。
-
-本專案已按這個結構準備：
-
-- 儲存庫資料夾：`AtlasPlanner-fixer`
-- GitHub 儲存庫名稱：**必須是 `AtlasPlanner`**（與 `Plugins/AtlasPlanner/AtlasPlanner.dll` 一致）
-- Release asset：`AtlasPlanner.zip`
-- zip 內部：`Plugins/AtlasPlanner/AtlasPlanner.dll`（另含 README）
-
-也就是說，把本專案推上 GitHub、建立 Release 並上傳 `AtlasPlanner.zip` 即可。
-專案內的 DLL 已編譯好；若只在本機使用，直接複製 `Plugins\AtlasPlanner`
-資料夾即可，不需要 GitHub。
 
 ## 設定檔
 
@@ -87,18 +60,6 @@ POE2Fixer 的「從 GitHub 新增」要求：
 - 君王之首路線規劃器：開
 - 顯示診斷：關
 
-## 建置
-
-需求：Visual Studio 2022、MSVC v143、Windows 10/11 SDK、C++20。
-
-1. 用 Visual Studio 開啟 `AtlasPlanner.sln`。
-2. 選 `Release | x64` 建置。
-3. 輸出在 `x64\Release\Plugins\AtlasPlanner\AtlasPlanner.dll`。
-
-專案已設定 `/utf-8`，原始碼中的繁體中文字串會正確編譯。
-也可以直接用 `cl.exe` 編譯 `Plugins\AtlasPlanner\AtlasPlanner.cpp` 與
-`POEFixer\imgui\*.cpp`，定義 `PLUGIN_EXPORTS`、`NOMINMAX`，使用 `/MD`
-執行期（與 POE2Fixer 相同）。
 
 ## 注意事項
 
